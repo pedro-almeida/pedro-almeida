@@ -37,10 +37,6 @@ Site estático da Tenório Fotografias, em HTML, CSS e JavaScript sem etapa de b
 
 Site da Espectro Ipê Soluções Tecnológicas. HTML.
 
-### [Psykhe](https://github.com/pedro-almeida/psykhe)
-
-Simulador aberto de treinamento em psicologia clínica e saúde mental, para estudantes e profissionais treinarem situações clínicas em ambiente seguro antes do atendimento real. Rust, licença Apache 2.0.
-
 ## Atividade no GitHub
 
 ![Sequência de contribuições de pedro-almeida no GitHub](https://streak-stats.demolab.com/?user=pedro-almeida&locale=pt_BR)
